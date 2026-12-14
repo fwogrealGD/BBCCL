@@ -27,7 +27,7 @@
             "hz": 240
         },
         {
-            "user": "P3nguin5",
+            "user": "supermarcus10081",
             "link": "https://youtu.be/vtu3KDoyMoA?si=0ZJ6jBL5njzTKj5w",
             "percent": 100,
             "hz": 60
@@ -47,6 +47,12 @@
         {
             "user": "hapi",
             "link": "https://www.youtube.com/watch?v=emcgCwIWM1Y",
+            "percent": 100,
+            "hz": 60
+        },
+        {
+            "user": "ploobie",
+            "link": "https://youtu.be/fG9k1zWGYVY?is=8gMmVqgZH1HfXzI3",
             "percent": 100,
             "hz": 60
         }

@@ -7,5 +7,11 @@
     "verification": "https://youtu.be/0WRRyD7bCXE",
     "percentToQualify": 78,
     "records": [
+        {
+            "user": "alex",
+            "link": "https://www.youtube.com/watch?v=pP3AyIyIIwE",
+            "percent": 100,
+            "hz": 240
+        }
     ]
 }

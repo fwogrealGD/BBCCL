@@ -1,11 +1,17 @@
 {
     "id": 3206028,
     "name": "pasta is stinky poopoo",
-    "author": "P3nguin5",
-    "creators": ["P3nguin5"],
-    "verifier": "P3nguin5",
+    "author": "supermarcus10081",
+    "creators": ["supermarcus10081"],
+    "verifier": "supermarcus10081",
     "verification": "https://youtu.be/dTx-z0Oymcw?si=WxeZCfOyPsgOHj20",
     "percentToQualify": 100,
     "records": [
+        {
+            "user": "ragechae",
+            "link": "https://www.youtube.com/watch?v=kIdFqvRDyo0",
+            "percent": 100,
+            "hz": 240
+        }
     ]
 }
