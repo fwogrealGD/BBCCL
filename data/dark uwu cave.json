@@ -36,6 +36,12 @@
             "link": "https://youtube.com/shorts/07x9uwVXQDQ?feature=share",
             "percent": 100,
             "hz": 120
+        },
+        {
+            "user": "vfoi",
+            "link": "https://www.youtube.com/watch?v=HPjFDzFqLs8",
+            "percent": 100,
+            "hz": 240
         }
     ]
 }
