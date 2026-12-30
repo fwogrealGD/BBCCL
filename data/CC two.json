@@ -1,11 +1,17 @@
 {
     "id": 2792810,
-    "name": "hapi",
+    "name": "CC two",
     "author": "hapi",
     "creators": ["hapi"],
     "verifier": "hapi",
     "verification": "https://youtu.be/K350D-V8mNc",
     "percentToQualify": 100,
     "records": [
+        {
+            "user": "sixfevers/fwogreal",
+            "link": "https://youtu.be/T-xTm6y31vs",
+            "percent": 100,
+            "hz": 60
+        }
     ]
 }
